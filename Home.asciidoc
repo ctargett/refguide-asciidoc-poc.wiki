@@ -1,0 +1,3 @@
+= New Solr Ref Guide
+
+This is a wiki to describe features/issues with the Solr Ref Guide conversion to Asciidoc format.
