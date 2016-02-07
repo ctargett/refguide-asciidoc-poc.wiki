@@ -1,0 +1,18 @@
+= Content Conversion Process
+Confluence content has been converted with the following process:
+
+* Export pages as HTML from Confluence
+* Lucidworks conversion ant tasks found in `confluence-export/conversion-tools/jsoup/build.xml`:
+** Clean up confluence styles (`ant scrape`)
+** Add document hierarchy as links to each page (`ant map` then `ant hier`)
+* Pandocs for html -> asciidoc conversion
+
+Once the pages have been converted, they need some additional cleanup:
+
+* Pandocs uses asciidoc conventions, some of which are simplified and extended with asciidoctor. For consistency, these should be modified:
+** Headings in asciidoc use `~` and `^` symbols to indicate levels, while Asciidoctor uses multiple equal signs `=` to indicate the level (the number of equal signs is the heading level). The equal sign approach is more straightforward and readable when editing pages.
+** Code example boxes are defined in asciidoc by multiple hyphens in a row before and after the example, Asciidoctor uses 4 hyphens.
+** <more to come>
+* Images exported out of Confluence have arcane naming and an odd directory structure. We should make the effort to clean those up in a consolidated image directory with human-readable names.
+
+It's important to note that conversion of content may be a time- and labor-intensive process, but is only required once.

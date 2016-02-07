@@ -1,0 +1,20 @@
+= Content Styling
+
+== HTML
+The `ant html` task applies a custom stylesheet found in `html/styles/ref-guide.css`. This is an adaptation of the default Asciidoc stylesheet.
+
+Some items still to do:
+
+* Update styles for Solr branding.
+
+== PDF
+
+PDF styles are driven by themes, which are defined in YAML files. The current theme is found in `pdf/themes/refguide-theme.yml`. The command to generate the PDF must include the theme directory and theme name or it will fall back to the default theme.
+
+The default theme has been modified to update the font colors. Some items still to do:
+
+* Proper headers and footers
+* Title page with appropriate ASF branding
+* Light gray highlight on inline monospace
+
+Instructions on how to modify the theme are found in the https://github.com/asciidoctor/asciidoctor-pdf/blob/master/docs/theming-guide.adoc[Asciidoctor PDF Theming Guide].
