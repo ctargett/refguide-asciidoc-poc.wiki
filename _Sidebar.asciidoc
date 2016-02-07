@@ -1,3 +1,2 @@
-= Pages
 
 include::Why.asciidoc[]
