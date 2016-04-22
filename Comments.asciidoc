@@ -1,3 +1,5 @@
+== User Comments
+
 A key feature of today's cwiki setup is the ability for users to comment on errors or inconsistencies with the current content. The ASF has a comment system that can be implemented.
 
 *Adding Comments to Pages*
