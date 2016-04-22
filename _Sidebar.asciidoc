@@ -1,5 +1,5 @@
 
-<<Why.asciidoc, Why Asciidoc>>
+<<Why, Why Asciidoc>>
 
 <<ContentConversion.asciidoc, Content Conversion Issues>>
 
