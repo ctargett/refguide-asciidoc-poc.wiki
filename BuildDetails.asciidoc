@@ -1,0 +1,35 @@
+== Build Details
+
+=== HTML-related Rules in build.xml
+
+The first part gets the required JAR file.
+
+[source,xml]
+----
+<get src="http://repo1.maven.org/maven2/org/asciidoctor/asciidoctor-ant/1.5.1/asciidoctor-ant-1.5.1.jar"
+  dest="lib/asciidoctor-ant.jar" usetimestamp="true"/>
+----
+
+The second part defines the rules for converting the documents to HTML.
+
+[source,xml]
+----
+<target name="doc">
+  <taskdef uri="antlib:org.asciidoctor.ant" resource="org/asciidoctor/ant/antlib.xml" classpath="lib/asciidoctor-ant.jar"/>
+  <asciidoctor:convert
+               sourceDirectory="asciidoc"
+               outputDirectory="html"
+               backend="html5"
+               extensions="asc"
+               sourceHighlighter="coderay"
+               embedAssets="true"
+               imagesDir="asciidoc/images">
+    <attribute key="docinfo1" value='' />
+    <attribute key="stylesheet" value="ref-guide.css" />
+    <attribute key="stylesdir" value="html/styles" />
+    <attribute key="icons" value="font" />
+    <attribute key="figure-caption!" value='' />
+    <attribute key="toc" value="right" />
+ </asciidoctor:convert>
+</target>
+----
