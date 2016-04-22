@@ -1,6 +1,5 @@
+[[Why Asciidoc|Why]]
 
-<<Why, Why Asciidoc>>
+[[Content Conversion Issues|ContentConversion]]
 
-<<ContentConversion.asciidoc, Content Conversion Issues>>
-
-<<Comments.asciidoc, Managing Comments>>
+[[Managing Comments|Comments]]
