@@ -1,0 +1,30 @@
+= Organization of Source Content
+
+Below are some examples of other projects who host their documentation (or books) in Asciidoc and are provided here as options for how to organize the Solr Ref Guide pages:
+
+* HBase
+** Source code: https://github.com/apache/hbase/tree/master/src/main/asciidoc
+** Production book: http://hbase.apache.org/book.html
+** JIRA for discussion to transition to HBase: https://issues.apache.org/jira/browse/HBASE-11533
+
+* Eclipse Project Handbook
+** Source code: http://git.eclipse.org/c/www.eclipse.org/projects.git/tree/handbook/source
+** Production: http://www.eclipse.org/projects/handbook/
+
+* Pro Git book
+** Source code: https://github.com/progit/progit2
+** Production: http://git-scm.com/book/en/v2
+
+* CouchDB book (O'Reilly)
+** Source code: not available publicly
+** Production: http://guide.couchdb.org/editions/1/en/index.html
+
+* Clojure Cookbook (O'Reilly)
+** Source code: https://github.com/clojure-cookbook/clojure-cookbook
+** Production: http://clojure-cookbook.com/ (link to purchase)
+
+* Asciidoctor.org website:
+** Source code: https://github.com/asciidoctor/asciidoctor.org
+** Production: http://asciidoctor.org
+
+For a much longer list, see https://github.com/asciidoctor/asciidoctor.org/issues/270.

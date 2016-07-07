@@ -1,0 +1,13 @@
+= Static Site Generators
+
+Site generators allow creation of complex templates such as navigation menus and Javascript-based comments (like the Apache comment system, described more below).
+
+No matter where the content is hosted, we should use a static site generator such as Jekyll, JBake, Awestruck & similar to generate the HTML pages.
+
+Jekyll has a lot of attention these days, but is Ruby-based and it's not easy to see how it and it's dependencies would fit with the current Solr build process. Or even how to make it work with Ant.
+
+http://www.jbake.org/[JBake] is Java-based, and touts itself as the "Jekyll of the JVM".
+
+Both of these options require each document to contain a metadata header, which includes the page title and status (such as "published", "draft", etc.).
+
+A downside to both options is they are primarily designed for blog posts, which is a slightly different paradigm than online documentation.
