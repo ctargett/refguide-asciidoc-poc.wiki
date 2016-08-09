@@ -14,7 +14,9 @@ Once the pages have been converted, they need some additional cleanup:
 ** Code example boxes are defined in asciidoc by multiple hyphens in a row before and after the example, Asciidoctor uses 4 hyphens.
 ** Anchors are defined with text between square brackets (like `[[ ]]`). Anchors are less necessary.
 ** <more to come>
-* Images exported out of Confluence have arcane naming and an odd directory structure. We should make the effort to clean those up in a consolidated image directory with human-readable names.
+* Images 
+** The images exported out of Confluence have arcane naming and an odd directory structure. We should make the effort to clean those up in a consolidated image directory with human-readable names.
+** Images will also need to be modified to have double-colons between `image` and `<path>` so they are treated as block images instead of inline images. Once converted to block images, must also be on newlines instead of inline with the text or they will not render in the PDF.
 
 The conversion script could be improved to programmatically fix some of these issues:
 
