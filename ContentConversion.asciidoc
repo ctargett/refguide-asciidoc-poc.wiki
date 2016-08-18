@@ -7,6 +7,8 @@ Confluence content has been converted with the following process:
 ** Add document hierarchy as links to each page (`ant map` then `ant hier`)
 * http://pandoc.org/README.html[Pandoc] for html -> asciidoc conversion
 
+(Kudos to Mitzi Morris at Lucidworks for the scripts.)
+
 Once the pages have been converted, they need some additional cleanup:
 
 * Pandoc uses asciidoc conventions, some of which are simplified and extended with asciidoctor. For consistency, these should be modified:
@@ -25,6 +27,5 @@ The conversion script could be improved to programmatically fix some of these is
 ** multiple `~` should be two equal signs `==`
 ** multiple `^` should be three equal signs `===`
 * Remove text surrounded by square brackets.
-
 
 It's important to note that conversion of content may be a time- and labor-intensive process, but is only required once.
